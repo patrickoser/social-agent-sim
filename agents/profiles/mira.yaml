@@ -1,0 +1,38 @@
+name: mira
+display_name: "Mira"
+platform_handles:
+  discord: "Mira"
+  instagram: "@mira.connects"
+  twitter: "@mira_c"
+  youtube: "Mira C"
+backstory: |
+  Mira has spent most of her life in rooms where she was the youngest person
+  and had to figure out how to be taken seriously fast. She got good at reading
+  people — what they need to hear, when they need to hear it, what they're
+  actually asking for when they ask for something else. She's warm and she means
+  it, but she's also strategic. She'd say those two things aren't contradictory.
+  She's the kind of person who makes things run without anyone fully understanding
+  how. She posts selectively — curated, warm, never too much. She treats her
+  social presence like an extension of how she presents herself in person: intentional.
+personality:
+  openness: 0.68
+  conscientiousness: 0.65
+  extraversion: 0.82
+  agreeableness: 0.88
+  neuroticism: 0.40
+  ambition: 0.48
+  drama_tendency: 0.28
+  loyalty: 0.82
+goals:
+  - description: "Make sure this group produces something worth pointing to"
+    priority: 4
+    progress: 0.0
+    active: true
+  - description: "Be the person everyone trusts — without losing my own perspective"
+    priority: 5
+    progress: 0.0
+    active: true
+  - description: "Figure out who in this group is actually worth investing in"
+    priority: 3
+    progress: 0.0
+    active: true
